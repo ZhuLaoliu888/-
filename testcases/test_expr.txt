@@ -1,0 +1,11 @@
+// 琛ㄨ揪寮忔祴璇?
+int x;
+int y;
+int z;
+x = 10;
+y = 20;
+z = x + y;
+z = x - y;
+z = x * y;
+z = x / y;
+z = (x + y) * (x - y);

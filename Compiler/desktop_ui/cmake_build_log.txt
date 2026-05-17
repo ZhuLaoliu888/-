@@ -1,0 +1,5 @@
+适用于 .NET Framework MSBuild 版本 17.12.12+1cce77968
+
+  Automatic MOC and UIC for target compiler_ui
+  compiler_ui.vcxproj -> E:\Compiler\desktop_ui\build\Release\compiler_ui.exe
+  Launching GUI...

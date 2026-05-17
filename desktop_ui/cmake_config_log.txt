@@ -1,0 +1,7 @@
+-- Selecting Windows SDK version 10.0.22621.0 to target Windows 10.0.22631.
+-- Found Threads: TRUE
+-- Found WrapAtomic: TRUE
+-- Could NOT find WrapVulkanHeaders (missing: Vulkan_INCLUDE_DIR) 
+-- Configuring done (2.2s)
+-- Generating done (0.9s)
+-- Build files have been written to: E:/Compiler/desktop_ui/build

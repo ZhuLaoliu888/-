@@ -1,0 +1,10 @@
+// 缁撴瀯浣撳畾涔夋祴璇?
+struct Point {
+    int x;
+    int y;
+};
+
+struct Rectangle {
+    int width;
+    int height;
+};

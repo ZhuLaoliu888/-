@@ -1,0 +1,10 @@
+E:\Compiler\main.cpp;E:\Compiler\build\compiler.dir\Release\main.obj
+E:\Compiler\SymTable.cpp;E:\Compiler\build\compiler.dir\Release\SymTable.obj
+E:\Compiler\Scanner.cpp;E:\Compiler\build\compiler.dir\Release\Scanner.obj
+E:\Compiler\Parser.cpp;E:\Compiler\build\compiler.dir\Release\Parser.obj
+E:\Compiler\Semantic.cpp;E:\Compiler\build\compiler.dir\Release\Semantic.obj
+E:\Compiler\Optimizer.cpp;E:\Compiler\build\compiler.dir\Release\Optimizer.obj
+E:\Compiler\CodeGen.cpp;E:\Compiler\build\compiler.dir\Release\CodeGen.obj
+E:\Compiler\Grammar.cpp;E:\Compiler\build\compiler.dir\Release\Grammar.obj
+E:\Compiler\Test.cpp;E:\Compiler\build\compiler.dir\Release\Test.obj
+E:\Compiler\UI.cpp;E:\Compiler\build\compiler.dir\Release\UI.obj

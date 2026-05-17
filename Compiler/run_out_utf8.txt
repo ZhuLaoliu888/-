@@ -1,0 +1,34 @@
+﻿
+=== Simple Grammar Compiler ===
+Version 1.0
+================================
+
+Compiling: testcases\test_var_decl.txt
+
+--- Lexical Analysis ---
+Tokens read: 12
+
+--- Syntax Analysis ---
+Parsing completed successfully
+
+--- Intermediate Code Generation ---
+Quadruples generated: 0
+
+--- Code Optimization (Level 1) ---
+Performing constant folding...
+Performing copy propagation...
+Optimized quadruples: 0
+
+--- Code Generation ---
+Generating target code...
+Instructions generated: 1
+
+========== Compilation Statistics ==========
+Source file: testcases\test_var_decl.txt
+Tokens: 12
+Initial quads: 0
+Optimized quads: 0
+Target instructions: 1
+Errors: 0
+Warnings: 0
+===========================================

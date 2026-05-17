@@ -1,0 +1,12 @@
+---windeployqt---
+FOUND E:\Qt\6.10.0\msvc2022_64\bin\windeployqt.exe
+
+---VCINSTALLDIR---
+ECHO ´¦ÓÚ¹Ø±Õ×´Ì¬¡£
+
+---cl.exe on PATH---
+cl not found on PATH
+
+---dxcompiler.dll---
+dxcompiler.dll not found in System32
+dxil.dll not found in System32
